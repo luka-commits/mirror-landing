@@ -376,11 +376,34 @@
         </div>
       </div>
 
-      <!-- Block B: Right-aligned — Copy trade -->
-      <div class="flex justify-center lg:justify-end">
-        <div class="max-w-sm w-full">
+      <!-- Block B: Copy trade — text left, card right -->
+      <div class="flex flex-col lg:flex-row items-center gap-8 lg:gap-16">
+        <div class="flex-1 order-2 lg:order-1">
           <p class="font-mono text-xs text-accent-green tracking-widest uppercase mb-3">Copy</p>
-          <h2 class="text-2xl sm:text-3xl font-bold mb-6">Copy any trade in 3 taps</h2>
+          <h2 class="text-2xl sm:text-3xl font-bold mb-4">Copy any trade in 3 taps</h2>
+          <p class="text-text-secondary text-sm leading-relaxed mb-6 max-w-sm">See a trade you like in your feed? Hit Copy, pick your size, confirm. Jupiter executes the swap instantly on your behalf. The whole flow takes under 5 seconds.</p>
+          <div class="space-y-3">
+            <div class="flex items-center gap-3">
+              <span class="w-6 h-6 rounded-full bg-accent-green/10 flex items-center justify-center flex-shrink-0">
+                <span class="text-accent-green text-xs font-mono font-bold">1</span>
+              </span>
+              <span class="text-sm text-text-secondary">Tap <span class="text-text-primary font-medium">Copy</span> on any buy trade</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="w-6 h-6 rounded-full bg-accent-green/10 flex items-center justify-center flex-shrink-0">
+                <span class="text-accent-green text-xs font-mono font-bold">2</span>
+              </span>
+              <span class="text-sm text-text-secondary">Choose your size — <span class="text-text-primary font-medium">0.5, 1, or 2 SOL</span></span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="w-6 h-6 rounded-full bg-accent-green/10 flex items-center justify-center flex-shrink-0">
+                <span class="text-accent-green text-xs font-mono font-bold">3</span>
+              </span>
+              <span class="text-sm text-text-secondary">Confirm — <span class="text-text-primary font-medium">Jupiter handles the rest</span></span>
+            </div>
+          </div>
+        </div>
+        <div class="max-w-sm w-full flex-shrink-0 order-1 lg:order-2">
           <div class="bg-bg-card border border-border-card rounded-2xl overflow-hidden">
             <div class="p-5">
               <div class="flex items-center gap-3 mb-5">
@@ -408,42 +431,72 @@
         </div>
       </div>
 
-      <!-- Block C: Left-aligned — Leaderboard -->
-      <div class="max-w-md">
-        <p class="font-mono text-xs text-solana-teal tracking-widest uppercase mb-3">Discover</p>
-        <h2 class="text-2xl sm:text-3xl font-bold mb-6">Find who's actually winning</h2>
-        <div class="bg-bg-card border border-border-card rounded-2xl overflow-hidden">
-          <div class="divide-y divide-border-card">
-            <div class="flex items-center justify-between px-5 py-4">
-              <div class="flex items-center gap-3">
-                <span class="font-mono text-xs text-accent-green w-5">1</span>
-                <div>
-                  <div class="text-sm text-text-primary font-medium">whaleAlert.sol</div>
-                  <div class="text-xs text-accent-green font-mono">+$12,847</div>
+      <!-- Block C: Leaderboard — card left, text right -->
+      <div class="flex flex-col lg:flex-row items-center gap-8 lg:gap-16">
+        <div class="max-w-md w-full flex-shrink-0">
+          <div class="bg-bg-card border border-border-card rounded-2xl overflow-hidden">
+            <div class="divide-y divide-border-card">
+              <div class="flex items-center justify-between px-5 py-4">
+                <div class="flex items-center gap-3">
+                  <span class="font-mono text-xs text-accent-green w-5">1</span>
+                  <div>
+                    <div class="text-sm text-text-primary font-medium">whaleAlert.sol</div>
+                    <div class="text-xs text-accent-green font-mono">+$12,847</div>
+                  </div>
                 </div>
+                <span class="text-xs bg-accent-green/10 text-accent-green px-3 py-1 rounded-full font-mono font-medium">Following</span>
               </div>
-              <span class="text-xs bg-accent-green/10 text-accent-green px-3 py-1 rounded-full font-mono font-medium">Following</span>
-            </div>
-            <div class="flex items-center justify-between px-5 py-4">
-              <div class="flex items-center gap-3">
-                <span class="font-mono text-xs text-text-secondary w-5">2</span>
-                <div>
-                  <div class="text-sm text-text-primary font-medium">solana_insider</div>
-                  <div class="text-xs text-accent-green font-mono">+$8,219</div>
+              <div class="flex items-center justify-between px-5 py-4">
+                <div class="flex items-center gap-3">
+                  <span class="font-mono text-xs text-text-secondary w-5">2</span>
+                  <div>
+                    <div class="text-sm text-text-primary font-medium">solana_insider</div>
+                    <div class="text-xs text-accent-green font-mono">+$8,219</div>
+                  </div>
                 </div>
+                <span class="text-xs border border-border-card text-text-secondary px-3 py-1 rounded-full font-mono">Follow</span>
               </div>
-              <span class="text-xs border border-border-card text-text-secondary px-3 py-1 rounded-full font-mono">Follow</span>
-            </div>
-            <div class="flex items-center justify-between px-5 py-4">
-              <div class="flex items-center gap-3">
-                <span class="font-mono text-xs text-text-secondary w-5">3</span>
-                <div>
-                  <div class="text-sm text-text-primary font-medium">degen_capital</div>
-                  <div class="text-xs text-accent-green font-mono">+$6,104</div>
+              <div class="flex items-center justify-between px-5 py-4">
+                <div class="flex items-center gap-3">
+                  <span class="font-mono text-xs text-text-secondary w-5">3</span>
+                  <div>
+                    <div class="text-sm text-text-primary font-medium">degen_capital</div>
+                    <div class="text-xs text-accent-green font-mono">+$6,104</div>
+                  </div>
                 </div>
+                <span class="text-xs border border-border-card text-text-secondary px-3 py-1 rounded-full font-mono">Follow</span>
               </div>
-              <span class="text-xs border border-border-card text-text-secondary px-3 py-1 rounded-full font-mono">Follow</span>
+              <div class="flex items-center justify-between px-5 py-4">
+                <div class="flex items-center gap-3">
+                  <span class="font-mono text-xs text-text-secondary w-5">4</span>
+                  <div>
+                    <div class="text-sm text-text-primary font-medium">jupiter_maxi</div>
+                    <div class="text-xs text-accent-green font-mono">+$4,892</div>
+                  </div>
+                </div>
+                <span class="text-xs border border-border-card text-text-secondary px-3 py-1 rounded-full font-mono">Follow</span>
+              </div>
+              <div class="flex items-center justify-between px-5 py-4">
+                <div class="flex items-center gap-3">
+                  <span class="font-mono text-xs text-text-secondary w-5">5</span>
+                  <div>
+                    <div class="text-sm text-text-primary font-medium">based_trader.sol</div>
+                    <div class="text-xs text-accent-green font-mono">+$3,211</div>
+                  </div>
+                </div>
+                <span class="text-xs border border-border-card text-text-secondary px-3 py-1 rounded-full font-mono">Follow</span>
+              </div>
             </div>
+          </div>
+        </div>
+        <div class="flex-1">
+          <p class="font-mono text-xs text-solana-teal tracking-widest uppercase mb-3">Discover</p>
+          <h2 class="text-2xl sm:text-3xl font-bold mb-4">Find who's actually winning</h2>
+          <p class="text-text-secondary text-sm leading-relaxed mb-5 max-w-sm">The leaderboard ranks wallets by real 7-day PnL — not followers, not hype. Find the traders who are actually making money and follow them in one tap.</p>
+          <div class="text-text-secondary text-sm leading-relaxed space-y-2">
+            <p><span class="text-text-primary font-medium">Ranked by real PnL</span> — no vanity metrics</p>
+            <p><span class="text-text-primary font-medium">One-tap follow</span> — their trades show up in your feed instantly</p>
+            <p><span class="text-text-primary font-medium">Updated daily</span> — yesterday's winners might not be today's</p>
           </div>
         </div>
       </div>
@@ -483,7 +536,58 @@
     </div>
   </section>
 
-  <!-- ==================== SECTION 5: CTA + FOOTER ==================== -->
+  <!-- ==================== FAQ ==================== -->
+  <section class="px-6 pb-20 lg:pb-28">
+    <div class="max-w-2xl mx-auto">
+      <h2 class="text-2xl sm:text-3xl font-bold mb-10">Frequently asked questions</h2>
+      <div class="divide-y divide-border-card">
+        <details class="group py-5 first:pt-0">
+          <summary class="flex items-center justify-between cursor-pointer list-none">
+            <span class="text-text-primary font-medium text-sm pr-4">How does copy-trading work on Mirror?</span>
+            <span class="text-text-secondary text-xl transition-transform group-open:rotate-45 flex-shrink-0">+</span>
+          </summary>
+          <p class="text-text-secondary text-sm leading-relaxed mt-3 pr-8">When you see a trade in your feed, tap Copy. You choose how much SOL to allocate (0.5, 1, or 2 SOL), then confirm. Mirror routes the swap through Jupiter — the same DEX already on every Seeker. The whole flow is 3 taps and takes under 5 seconds.</p>
+        </details>
+        <details class="group py-5">
+          <summary class="flex items-center justify-between cursor-pointer list-none">
+            <span class="text-text-primary font-medium text-sm pr-4">Do I need a Seeker device to use Mirror?</span>
+            <span class="text-text-secondary text-xl transition-transform group-open:rotate-45 flex-shrink-0">+</span>
+          </summary>
+          <p class="text-text-secondary text-sm leading-relaxed mt-3 pr-8">Mirror is built specifically for Seeker and uses native features like Seed Vault signing and the dApp Store. It's designed to run on Seeker hardware — you won't find it on iOS or Google Play.</p>
+        </details>
+        <details class="group py-5">
+          <summary class="flex items-center justify-between cursor-pointer list-none">
+            <span class="text-text-primary font-medium text-sm pr-4">Where does the trading data come from?</span>
+            <span class="text-text-secondary text-xl transition-transform group-open:rotate-45 flex-shrink-0">+</span>
+          </summary>
+          <p class="text-text-secondary text-sm leading-relaxed mt-3 pr-8">All trade data comes directly from on-chain activity via Helius webhooks. When a wallet you follow makes a swap on any Solana DEX, Mirror picks it up in real time and pushes it to your feed. No scraping, no delays — just raw blockchain data.</p>
+        </details>
+        <details class="group py-5">
+          <summary class="flex items-center justify-between cursor-pointer list-none">
+            <span class="text-text-primary font-medium text-sm pr-4">What does SKR unlock?</span>
+            <span class="text-text-secondary text-xl transition-transform group-open:rotate-45 flex-shrink-0">+</span>
+          </summary>
+          <p class="text-text-secondary text-sm leading-relaxed mt-3 pr-8">Free users get delayed trade alerts and can follow up to 5 wallets. Holding SKR (Solana Mobile's native token) unlocks instant push notifications and unlimited wallet follows. It's a natural integration — not a paywall.</p>
+        </details>
+        <details class="group py-5">
+          <summary class="flex items-center justify-between cursor-pointer list-none">
+            <span class="text-text-primary font-medium text-sm pr-4">Is my wallet safe?</span>
+            <span class="text-text-secondary text-xl transition-transform group-open:rotate-45 flex-shrink-0">+</span>
+          </summary>
+          <p class="text-text-secondary text-sm leading-relaxed mt-3 pr-8">Mirror never touches your private keys. All transactions are signed through Seeker's Seed Vault — a hardware-level secure enclave built into the device. You approve every trade individually. No seed phrases are ever exposed.</p>
+        </details>
+        <details class="group py-5 last:pb-0">
+          <summary class="flex items-center justify-between cursor-pointer list-none">
+            <span class="text-text-primary font-medium text-sm pr-4">How is the leaderboard ranked?</span>
+            <span class="text-text-secondary text-xl transition-transform group-open:rotate-45 flex-shrink-0">+</span>
+          </summary>
+          <p class="text-text-secondary text-sm leading-relaxed mt-3 pr-8">Wallets are ranked by actual 7-day realized PnL calculated from on-chain swap data. No follower counts, no engagement metrics — just who made the most money in the last week. Rankings update daily.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CTA ==================== -->
   <section class="px-6 pb-12">
     <div class="max-w-6xl mx-auto text-center py-16">
       <h2 class="text-3xl sm:text-4xl font-bold mb-4">Stop watching from the sidelines.</h2>
